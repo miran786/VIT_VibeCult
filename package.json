@@ -1,0 +1,18 @@
+{
+  "name": "vit-vibecult",
+  "version": "1.0.0",
+  "description": "Real-time video chat platform with keyword-based matching",
+  "main": "app.js",
+  "scripts": {
+    "test": "cd test && npm install && node runTests.js",
+    "start": "nodemon app.js",
+    "start:prod": "node app.js"
+  },
+  "author": "Timothy Lam",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "nodemon": "^2.0.22",
+    "socket.io": "^4.1.1"
+  }
+}
